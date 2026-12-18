@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e293b, #475569);
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 330px;
+    padding: 25px;
+    background: #172033;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.display {
+    background: #e2e8f0;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    text-align: right;
+}
+
+#previous {
+    height: 20px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+#screen {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #172033;
+    font-size: 30px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    background: #334155;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #64748b;
+    transform: scale(1.04);
+}
+
+.operator {
+    background: #d97706;
+}
+
+.clear {
+    background: #dc2626;
+}
+
+.delete {
+    background: #64748b;
+    font-size: 16px;
+}
+
+.equals {
+    background: #16a34a;
+    grid-row: span 2;
+    height: auto;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.calculator p {
+    color: #cbd5e1;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
